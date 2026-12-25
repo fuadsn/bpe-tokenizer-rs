@@ -1,0 +1,21 @@
+[package]
+name = "bpe-tokenizer-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency byte-level BPE tokenizer trainer, encoder, decoder, and offline explorer in Rust"
+license = "MIT"
+readme = "README.md"
+
+[lib]
+name = "bpe_tokenizer_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bpe-tokenizer"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
