@@ -1,0 +1,216 @@
+Byte-Pair Encoding (BPE) builds a compact subword vocabulary directly over UTF-8 bytes.
+Instead of falling back to <unk> tokens on unseen words or symbols, every byte 0x00..0xFF
+already has a dedicated token ID. Merging frequent adjacent pairs compresses repeated words,
+common prefixes, suffixes, and syntax tokens while preserving exact byte-level round-trips.
+
+In systems programming, tokenizers sit on the critical path of data preprocessing pipelines.
+Consider a Rust function processing a stream of records:
+
+pub fn process_batch(records: &[&str], limit: usize) -> Vec<usize> {
+    let mut totals = Vec::with_capacity(records.len());
+    for (idx, record) in records.iter().enumerate() {
+        if idx >= limit {
+            break;
+        }
+        totals.push(record.len());
+    }
+    totals
+}
+
+Numbers like 2026, 4096, 65535, and 123456789 are split into short digit groups so the
+vocabulary doesn't waste merges memorizing arbitrary integers. Contractions such as don't,
+we're, it's, they've, and I'll split cleanly from their stems.
+
+Multilingual & symbol coverage:
+- Japanese: 東京の天気は晴れです。バイトペア符号化。
+- Korean: 바이트 페어 인코딩 테스트.
+- Symbols & Emoji: 🦀 Rust + ⚡ BPE = 🎯 100% lossless!
+Byte-Pair Encoding (BPE) builds a compact subword vocabulary directly over UTF-8 bytes.
+Instead of falling back to <unk> tokens on unseen words or symbols, every byte 0x00..0xFF
+already has a dedicated token ID. Merging frequent adjacent pairs compresses repeated words,
+common prefixes, suffixes, and syntax tokens while preserving exact byte-level round-trips.
+
+In systems programming, tokenizers sit on the critical path of data preprocessing pipelines.
+Consider a Rust function processing a stream of records:
+
+pub fn process_batch(records: &[&str], limit: usize) -> Vec<usize> {
+    let mut totals = Vec::with_capacity(records.len());
+    for (idx, record) in records.iter().enumerate() {
+        if idx >= limit {
+            break;
+        }
+        totals.push(record.len());
+    }
+    totals
+}
+
+Numbers like 2026, 4096, 65535, and 123456789 are split into short digit groups so the
+vocabulary doesn't waste merges memorizing arbitrary integers. Contractions such as don't,
+we're, it's, they've, and I'll split cleanly from their stems.
+
+Multilingual & symbol coverage:
+- Japanese: 東京の天気は晴れです。バイトペア符号化。
+- Korean: 바이트 페어 인코딩 테스트.
+- Symbols & Emoji: 🦀 Rust + ⚡ BPE = 🎯 100% lossless!
+Byte-Pair Encoding (BPE) builds a compact subword vocabulary directly over UTF-8 bytes.
+Instead of falling back to <unk> tokens on unseen words or symbols, every byte 0x00..0xFF
+already has a dedicated token ID. Merging frequent adjacent pairs compresses repeated words,
+common prefixes, suffixes, and syntax tokens while preserving exact byte-level round-trips.
+
+In systems programming, tokenizers sit on the critical path of data preprocessing pipelines.
+Consider a Rust function processing a stream of records:
+
+pub fn process_batch(records: &[&str], limit: usize) -> Vec<usize> {
+    let mut totals = Vec::with_capacity(records.len());
+    for (idx, record) in records.iter().enumerate() {
+        if idx >= limit {
+            break;
+        }
+        totals.push(record.len());
+    }
+    totals
+}
+
+Numbers like 2026, 4096, 65535, and 123456789 are split into short digit groups so the
+vocabulary doesn't waste merges memorizing arbitrary integers. Contractions such as don't,
+we're, it's, they've, and I'll split cleanly from their stems.
+
+Multilingual & symbol coverage:
+- Japanese: 東京の天気は晴れです。バイトペア符号化。
+- Korean: 바이트 페어 인코딩 테스트.
+- Symbols & Emoji: 🦀 Rust + ⚡ BPE = 🎯 100% lossless!
+Byte-Pair Encoding (BPE) builds a compact subword vocabulary directly over UTF-8 bytes.
+Instead of falling back to <unk> tokens on unseen words or symbols, every byte 0x00..0xFF
+already has a dedicated token ID. Merging frequent adjacent pairs compresses repeated words,
+common prefixes, suffixes, and syntax tokens while preserving exact byte-level round-trips.
+
+In systems programming, tokenizers sit on the critical path of data preprocessing pipelines.
+Consider a Rust function processing a stream of records:
+
+pub fn process_batch(records: &[&str], limit: usize) -> Vec<usize> {
+    let mut totals = Vec::with_capacity(records.len());
+    for (idx, record) in records.iter().enumerate() {
+        if idx >= limit {
+            break;
+        }
+        totals.push(record.len());
+    }
+    totals
+}
+
+Numbers like 2026, 4096, 65535, and 123456789 are split into short digit groups so the
+vocabulary doesn't waste merges memorizing arbitrary integers. Contractions such as don't,
+we're, it's, they've, and I'll split cleanly from their stems.
+
+Multilingual & symbol coverage:
+- Japanese: 東京の天気は晴れです。バイトペア符号化。
+- Korean: 바이트 페어 인코딩 테스트.
+- Symbols & Emoji: 🦀 Rust + ⚡ BPE = 🎯 100% lossless!
+Byte-Pair Encoding (BPE) builds a compact subword vocabulary directly over UTF-8 bytes.
+Instead of falling back to <unk> tokens on unseen words or symbols, every byte 0x00..0xFF
+already has a dedicated token ID. Merging frequent adjacent pairs compresses repeated words,
+common prefixes, suffixes, and syntax tokens while preserving exact byte-level round-trips.
+
+In systems programming, tokenizers sit on the critical path of data preprocessing pipelines.
+Consider a Rust function processing a stream of records:
+
+pub fn process_batch(records: &[&str], limit: usize) -> Vec<usize> {
+    let mut totals = Vec::with_capacity(records.len());
+    for (idx, record) in records.iter().enumerate() {
+        if idx >= limit {
+            break;
+        }
+        totals.push(record.len());
+    }
+    totals
+}
+
+Numbers like 2026, 4096, 65535, and 123456789 are split into short digit groups so the
+vocabulary doesn't waste merges memorizing arbitrary integers. Contractions such as don't,
+we're, it's, they've, and I'll split cleanly from their stems.
+
+Multilingual & symbol coverage:
+- Japanese: 東京の天気は晴れです。バイトペア符号化。
+- Korean: 바이트 페어 인코딩 테스트.
+- Symbols & Emoji: 🦀 Rust + ⚡ BPE = 🎯 100% lossless!
+Byte-Pair Encoding (BPE) builds a compact subword vocabulary directly over UTF-8 bytes.
+Instead of falling back to <unk> tokens on unseen words or symbols, every byte 0x00..0xFF
+already has a dedicated token ID. Merging frequent adjacent pairs compresses repeated words,
+common prefixes, suffixes, and syntax tokens while preserving exact byte-level round-trips.
+
+In systems programming, tokenizers sit on the critical path of data preprocessing pipelines.
+Consider a Rust function processing a stream of records:
+
+pub fn process_batch(records: &[&str], limit: usize) -> Vec<usize> {
+    let mut totals = Vec::with_capacity(records.len());
+    for (idx, record) in records.iter().enumerate() {
+        if idx >= limit {
+            break;
+        }
+        totals.push(record.len());
+    }
+    totals
+}
+
+Numbers like 2026, 4096, 65535, and 123456789 are split into short digit groups so the
+vocabulary doesn't waste merges memorizing arbitrary integers. Contractions such as don't,
+we're, it's, they've, and I'll split cleanly from their stems.
+
+Multilingual & symbol coverage:
+- Japanese: 東京の天気は晴れです。バイトペア符号化。
+- Korean: 바이트 페어 인코딩 테스트.
+- Symbols & Emoji: 🦀 Rust + ⚡ BPE = 🎯 100% lossless!
+Byte-Pair Encoding (BPE) builds a compact subword vocabulary directly over UTF-8 bytes.
+Instead of falling back to <unk> tokens on unseen words or symbols, every byte 0x00..0xFF
+already has a dedicated token ID. Merging frequent adjacent pairs compresses repeated words,
+common prefixes, suffixes, and syntax tokens while preserving exact byte-level round-trips.
+
+In systems programming, tokenizers sit on the critical path of data preprocessing pipelines.
+Consider a Rust function processing a stream of records:
+
+pub fn process_batch(records: &[&str], limit: usize) -> Vec<usize> {
+    let mut totals = Vec::with_capacity(records.len());
+    for (idx, record) in records.iter().enumerate() {
+        if idx >= limit {
+            break;
+        }
+        totals.push(record.len());
+    }
+    totals
+}
+
+Numbers like 2026, 4096, 65535, and 123456789 are split into short digit groups so the
+vocabulary doesn't waste merges memorizing arbitrary integers. Contractions such as don't,
+we're, it's, they've, and I'll split cleanly from their stems.
+
+Multilingual & symbol coverage:
+- Japanese: 東京の天気は晴れです。バイトペア符号化。
+- Korean: 바이트 페어 인코딩 테스트.
+- Symbols & Emoji: 🦀 Rust + ⚡ BPE = 🎯 100% lossless!
+Byte-Pair Encoding (BPE) builds a compact subword vocabulary directly over UTF-8 bytes.
+Instead of falling back to <unk> tokens on unseen words or symbols, every byte 0x00..0xFF
+already has a dedicated token ID. Merging frequent adjacent pairs compresses repeated words,
+common prefixes, suffixes, and syntax tokens while preserving exact byte-level round-trips.
+
+In systems programming, tokenizers sit on the critical path of data preprocessing pipelines.
+Consider a Rust function processing a stream of records:
+
+pub fn process_batch(records: &[&str], limit: usize) -> Vec<usize> {
+    let mut totals = Vec::with_capacity(records.len());
+    for (idx, record) in records.iter().enumerate() {
+        if idx >= limit {
+            break;
+        }
+        totals.push(record.len());
+    }
+    totals
+}
+
+Numbers like 2026, 4096, 65535, and 123456789 are split into short digit groups so the
+vocabulary doesn't waste merges memorizing arbitrary integers. Contractions such as don't,
+we're, it's, they've, and I'll split cleanly from their stems.
+
+Multilingual & symbol coverage:
+- Japanese: 東京の天気は晴れです。バイトペア符号化。
+- Korean: 바이트 페어 인코딩 테스트.
+- Symbols & Emoji: 🦀 Rust + ⚡ BPE = 🎯 100% lossless!

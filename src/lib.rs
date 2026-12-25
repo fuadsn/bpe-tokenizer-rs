@@ -4,6 +4,7 @@ pub mod bpe;
 pub mod byte_level;
 pub mod json;
 pub mod pretokenizer;
+pub mod web;
 
 use std::fmt;
 
