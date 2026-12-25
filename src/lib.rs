@@ -1,9 +1,12 @@
 //! Zero-dependency byte-level BPE tokenizer library.
 
+pub mod bpe;
 pub mod byte_level;
 pub mod pretokenizer;
 
 use std::fmt;
+
+pub use bpe::{BpeConfig, BpeTokenizer, EncodeStats, MergeRule, TokenPiece};
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum BpeError {
